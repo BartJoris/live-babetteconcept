@@ -34,7 +34,13 @@ function stubOdoo(
   orders: unknown[],
   payments: unknown[],
   closed?: {
-    session: { id: number; name: string; stop_at: string };
+    session: {
+      id: number;
+      name: string;
+      stop_at: string;
+      start_at?: string;
+      employee_id?: [number, string] | false;
+    };
     orders: unknown[];
   },
 ) {
